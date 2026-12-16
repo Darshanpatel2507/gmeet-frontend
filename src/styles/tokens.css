@@ -1,0 +1,36 @@
+:root {
+  --color-surface: #FAF8FF;
+  --color-surface-dim: #CBD4DF;
+  --color-surface-bright: #FAF8FF;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F4F2FC;
+  --color-surface-container: #EBEBF9;
+  --color-surface-container-high: #E2E3F6;
+  --color-surface-container-highest: #D8DAF2;
+  --color-on-surface: #0B1B32;
+  --color-on-surface-variant: #474C5E;
+  --color-inverse-surface: #0B1B32;
+  --color-inverse-on-surface: #FAF8FF;
+  --color-outline: #73788C;
+  --color-outline-variant: #D2D5E6;
+  --color-surface-tint: #26415E;
+  --color-primary: #26415E;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #26415E;
+  --color-on-primary-container: #FFFFFF;
+  --color-inverse-primary: #D5DCE8;
+  --color-secondary: #944D83;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #F7CBEB;
+  --color-on-secondary-container: #4A1840;
+  --color-tertiary: #6C5978;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #DFC9EC;
+  --color-on-tertiary-container: #3B2847;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-navy-dark: #0B1B32;
+  --color-navy-slate: #26415E;
+  --color-speaker-you: #26415E;
+  --color-speaker-them: #D182BA;
+}
